@@ -1,9 +1,9 @@
 {
   "source": "letterboxd",
   "user": "mulla759",
-  "generatedAt": "2026-12-16T18:35:19.034Z",
+  "generatedAt": "2026-12-17T14:48:03.030Z",
   "posterSource": "letterboxd",
-  "count": 12,
+  "count": 10,
   "items": [
     {
       "id": "letterboxd-review-1616178422",
@@ -193,44 +193,6 @@
       "tmdbId": "805058",
       "tone": "cool",
       "poster": "https://a.ltrbxd.com/resized/film-poster/7/2/2/3/7/9/722379-aloners-0-600-0-900-crop.jpg?v=4da021aeb0",
-      "posterSource": "letterboxd"
-    },
-    {
-      "id": "letterboxd-review-1433940813",
-      "medium": "film",
-      "mlabel": "Film",
-      "title": "Che: Part Two",
-      "year": "2008",
-      "rating": 4.5,
-      "rewatch": false,
-      "date": "4 Aug",
-      "watchedDate": "2026-08-04",
-      "reviewTitle": "Che: Part Two",
-      "review": "Love the cinematic difference between 1 & 2 “Patria o Muerte”",
-      "lb": "letterboxd.com/mulla759/film/che-part-two/",
-      "by": "Steven Soderbergh",
-      "tmdbId": "8880",
-      "tone": "sienna",
-      "poster": "https://a.ltrbxd.com/resized/sm/upload/ro/pp/41/2a/che-2-0-600-0-900-crop.jpg?v=0d242677d0",
-      "posterSource": "letterboxd"
-    },
-    {
-      "id": "letterboxd-review-1425152406",
-      "medium": "film",
-      "mlabel": "Film",
-      "title": "Spider-Man: Brand New Day",
-      "year": "2026",
-      "rating": 4,
-      "rewatch": false,
-      "date": "31 Jul",
-      "watchedDate": "2026-07-31",
-      "reviewTitle": "Spider-Man: Brand New Day",
-      "review": "Tom holland you’ve done miracles on me",
-      "lb": "letterboxd.com/mulla759/film/spider-man-brand-new-day/",
-      "by": "Destin Daniel Cretton",
-      "tmdbId": "969681",
-      "tone": "pine",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-600-0-900-crop.jpg?v=ebe6beb4fc",
       "posterSource": "letterboxd"
     }
   ]
